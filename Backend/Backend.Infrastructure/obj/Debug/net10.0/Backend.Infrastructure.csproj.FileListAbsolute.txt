@@ -1,0 +1,17 @@
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\bin\Debug\net10.0\Backend.Infrastructure.deps.json
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\bin\Debug\net10.0\Backend.Infrastructure.runtimeconfig.json
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\bin\Debug\net10.0\Backend.Infrastructure.dll
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\bin\Debug\net10.0\Backend.Infrastructure.pdb
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\bin\Debug\net10.0\Backend.Core.dll
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\bin\Debug\net10.0\Backend.Core.pdb
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\Backend.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\Backend.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\Backend.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\Backend.Infrastructure.AssemblyInfo.cs
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\Backend.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\Backend..20A4AD1D.Up2Date
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\Backend.Infrastructure.dll
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\refint\Backend.Infrastructure.dll
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\Backend.Infrastructure.pdb
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\Backend.Infrastructure.genruntimeconfig.cache
+C:\Users\HOME\Desktop\DotnetTask\Backend\Backend.Infrastructure\obj\Debug\net10.0\ref\Backend.Infrastructure.dll
